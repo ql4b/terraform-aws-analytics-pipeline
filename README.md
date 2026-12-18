@@ -4,6 +4,8 @@
 
 Terraform module that creates a complete analytics pipeline: SQS → Lambda Bridge → Kinesis Data Firehose → S3 + OpenSearch, with optional Lambda data transformation.
 
+Companion post: [Serverless Analytics Pipelines with Terraform](https://cloudless.sh/log/serverless-analytics-pipeline/) on the cloudless blog: how migrating a bespoke OpenSearch ingestion pipeline led to this module.
+
 ![analytics-pipeline](https://raw.githubusercontent.com/ql4b/terraform-aws-analytics-pipeline/main/doc/analytics-pipeline-v2.jpg)
 
 
@@ -412,3 +414,5 @@ MIT
 | <a name="output_s3_bucket_name"></a> [s3\_bucket\_name](#output\_s3\_bucket\_name) | Name of the S3 backup bucket |
 | <a name="output_sqs_bridge"></a> [sqs\_bridge](#output\_sqs\_bridge) | n/a |
 <!-- END_TF_DOCS -->
+
+<img src="https://ql4b.net/p.gif?s=readme&i=terraform-aws-analytics-pipeline" width="1" height="1" alt="">
